@@ -1,0 +1,678 @@
+[
+  {
+    "area": "Chandhapura",
+    "city_airport": {
+      "shared": 660,
+      "sedan": 1060,
+      "suv": 1810
+    },
+    "airport_city": {
+      "shared": 760,
+      "sedan": 1160,
+      "suv": 1910
+    }
+  },
+  {
+    "area": "Bommasandra",
+    "city_airport": {
+      "shared": 640,
+      "sedan": 1030,
+      "suv": 1760
+    },
+    "airport_city": {
+      "shared": 740,
+      "sedan": 1130,
+      "suv": 1860
+    }
+  },
+  {
+    "area": "Jigani",
+    "city_airport": {
+      "shared": 690,
+      "sedan": 1110,
+      "suv": 1890
+    },
+    "airport_city": {
+      "shared": 790,
+      "sedan": 1210,
+      "suv": 1990
+    }
+  },
+  {
+    "area": "Hebbagodi",
+    "city_airport": {
+      "shared": 630,
+      "sedan": 1020,
+      "suv": 1730
+    },
+    "airport_city": {
+      "shared": 730,
+      "sedan": 1120,
+      "suv": 1830
+    }
+  },
+  {
+    "area": "Electronic City – Neeladri Nagar",
+    "city_airport": {
+      "shared": 620,
+      "sedan": 1010,
+      "suv": 1720
+    },
+    "airport_city": {
+      "shared": 720,
+      "sedan": 1110,
+      "suv": 1820
+    }
+  },
+  {
+    "area": "Electronic City – Phase 1",
+    "city_airport": {
+      "shared": 600,
+      "sedan": 980,
+      "suv": 1670
+    },
+    "airport_city": {
+      "shared": 700,
+      "sedan": 1080,
+      "suv": 1770
+    }
+  },
+  {
+    "area": "Kammasandra – Hebbagodi",
+    "city_airport": {
+      "shared": 630,
+      "sedan": 1020,
+      "suv": 1750
+    },
+    "airport_city": {
+      "shared": 730,
+      "sedan": 1120,
+      "suv": 1850
+    }
+  },
+  {
+    "area": "Electronic City – Phase 2",
+    "city_airport": {
+      "shared": 610,
+      "sedan": 990,
+      "suv": 1690
+    },
+    "airport_city": {
+      "shared": 710,
+      "sedan": 1090,
+      "suv": 1790
+    }
+  },
+  {
+    "area": "Sarjapura",
+    "city_airport": {
+      "shared": 710,
+      "sedan": 1140,
+      "suv": 1950
+    },
+    "airport_city": {
+      "shared": 810,
+      "sedan": 1240,
+      "suv": 2050
+    }
+  },
+  {
+    "area": "Dommasandra",
+    "city_airport": {
+      "shared": 660,
+      "sedan": 1060,
+      "suv": 1810
+    },
+    "airport_city": {
+      "shared": 760,
+      "sedan": 1160,
+      "suv": 1910
+    }
+  },
+  {
+    "area": "Kodati Gate",
+    "city_airport": {
+      "shared": 650,
+      "sedan": 1050,
+      "suv": 1780
+    },
+    "airport_city": {
+      "shared": 750,
+      "sedan": 1150,
+      "suv": 1880
+    }
+  },
+  {
+    "area": "Konapana Agrahara",
+    "city_airport": {
+      "shared": 620,
+      "sedan": 1010,
+      "suv": 1730
+    },
+    "airport_city": {
+      "shared": 720,
+      "sedan": 1110,
+      "suv": 1830
+    }
+  },
+  {
+    "area": "Hosa Road",
+    "city_airport": {
+      "shared": 560,
+      "sedan": 920,
+      "suv": 1580
+    },
+    "airport_city": {
+      "shared": 660,
+      "sedan": 1020,
+      "suv": 1680
+    }
+  },
+  {
+    "area": "Gattahalli",
+    "city_airport": {
+      "shared": 660,
+      "sedan": 1070,
+      "suv": 1830
+    },
+    "airport_city": {
+      "shared": 760,
+      "sedan": 1170,
+      "suv": 1930
+    }
+  },
+  {
+    "area": "Choodasandra",
+    "city_airport": {
+      "shared": 630,
+      "sedan": 1030,
+      "suv": 1750
+    },
+    "airport_city": {
+      "shared": 730,
+      "sedan": 1130,
+      "suv": 1850
+    }
+  },
+  {
+    "area": "Rayasandra",
+    "city_airport": {
+      "shared": 580,
+      "sedan": 950,
+      "suv": 1620
+    },
+    "airport_city": {
+      "shared": 680,
+      "sedan": 1050,
+      "suv": 1720
+    }
+  },
+  {
+    "area": "Harlur",
+    "city_airport": {
+      "shared": 620,
+      "sedan": 1000,
+      "suv": 1710
+    },
+    "airport_city": {
+      "shared": 720,
+      "sedan": 1100,
+      "suv": 1810
+    }
+  },
+  {
+    "area": "Kudlu Gate",
+    "city_airport": {
+      "shared": 540,
+      "sedan": 890,
+      "suv": 1520
+    },
+    "airport_city": {
+      "shared": 640,
+      "sedan": 990,
+      "suv": 1620
+    }
+  },
+  {
+    "area": "Begur",
+    "city_airport": {
+      "shared": 560,
+      "sedan": 910,
+      "suv": 1560
+    },
+    "airport_city": {
+      "shared": 660,
+      "sedan": 1010,
+      "suv": 1660
+    }
+  },
+  {
+    "area": "Hulimav",
+    "city_airport": {
+      "shared": 550,
+      "sedan": 910,
+      "suv": 1550
+    },
+    "airport_city": {
+      "shared": 650,
+      "sedan": 1010,
+      "suv": 1650
+    }
+  },
+  {
+    "area": "Bommanahalli",
+    "city_airport": {
+      "shared": 520,
+      "sedan": 860,
+      "suv": 1470
+    },
+    "airport_city": {
+      "shared": 620,
+      "sedan": 960,
+      "suv": 1570
+    }
+  },
+  {
+    "area": "HSR Layout",
+    "city_airport": {
+      "shared": 630,
+      "sedan": 1020,
+      "suv": 1730
+    },
+    "airport_city": {
+      "shared": 730,
+      "sedan": 1120,
+      "suv": 1830
+    }
+  },
+  {
+    "area": "Kotanur",
+    "city_airport": {
+      "shared": 550,
+      "sedan": 910,
+      "suv": 1550
+    },
+    "airport_city": {
+      "shared": 650,
+      "sedan": 1010,
+      "suv": 1650
+    }
+  },
+  {
+    "area": "JP Nagar",
+    "city_airport": {
+      "shared": 530,
+      "sedan": 870,
+      "suv": 1480
+    },
+    "airport_city": {
+      "shared": 630,
+      "sedan": 970,
+      "suv": 1580
+    }
+  },
+  {
+    "area": "Arekere",
+    "city_airport": {
+      "shared": 530,
+      "sedan": 870,
+      "suv": 1490
+    },
+    "airport_city": {
+      "shared": 630,
+      "sedan": 970,
+      "suv": 1590
+    }
+  },
+  {
+    "area": "BTM 1st Stage",
+    "city_airport": {
+      "shared": 500,
+      "sedan": 830,
+      "suv": 1420
+    },
+    "airport_city": {
+      "shared": 600,
+      "sedan": 930,
+      "suv": 1520
+    }
+  },
+  {
+    "area": "BTM 2nd Stage",
+    "city_airport": {
+      "shared": 510,
+      "sedan": 850,
+      "suv": 1450
+    },
+    "airport_city": {
+      "shared": 610,
+      "sedan": 950,
+      "suv": 1550
+    }
+  },
+  {
+    "area": "Jayanagar",
+    "city_airport": {
+      "shared": 480,
+      "sedan": 800,
+      "suv": 1370
+    },
+    "airport_city": {
+      "shared": 580,
+      "sedan": 900,
+      "suv": 1470
+    }
+  },
+  {
+    "area": "Banashankari",
+    "city_airport": {
+      "shared": 500,
+      "sedan": 820,
+      "suv": 1410
+    },
+    "airport_city": {
+      "shared": 600,
+      "sedan": 920,
+      "suv": 1510
+    }
+  },
+  {
+    "area": "Royal Meenakshi Mall – Bannerghatta Road",
+    "city_airport": {
+      "shared": 550,
+      "sedan": 890,
+      "suv": 1530
+    },
+    "airport_city": {
+      "shared": 650,
+      "sedan": 990,
+      "suv": 1630
+    }
+  },
+  {
+    "area": "Lalbagh",
+    "city_airport": {
+      "shared": 460,
+      "sedan": 770,
+      "suv": 1320
+    },
+    "airport_city": {
+      "shared": 560,
+      "sedan": 870,
+      "suv": 1420
+    }
+  },
+  {
+    "area": "Koramangala",
+    "city_airport": {
+      "shared": 500,
+      "sedan": 820,
+      "suv": 1410
+    },
+    "airport_city": {
+      "shared": 600,
+      "sedan": 920,
+      "suv": 1510
+    }
+  },
+  {
+    "area": "Indiranagar",
+    "city_airport": {
+      "shared": 490,
+      "sedan": 810,
+      "suv": 1390
+    },
+    "airport_city": {
+      "shared": 590,
+      "sedan": 910,
+      "suv": 1490
+    }
+  },
+  {
+    "area": "Ibbalur",
+    "city_airport": {
+      "shared": 590,
+      "sedan": 960,
+      "suv": 1640
+    },
+    "airport_city": {
+      "shared": 690,
+      "sedan": 1060,
+      "suv": 1740
+    }
+  },
+  {
+    "area": "Bellandur",
+    "city_airport": {
+      "shared": 570,
+      "sedan": 930,
+      "suv": 1590
+    },
+    "airport_city": {
+      "shared": 670,
+      "sedan": 1030,
+      "suv": 1690
+    }
+  },
+  {
+    "area": "Kadubeesanahalli",
+    "city_airport": {
+      "shared": 550,
+      "sedan": 900,
+      "suv": 1530
+    },
+    "airport_city": {
+      "shared": 650,
+      "sedan": 1000,
+      "suv": 1630
+    }
+  },
+  {
+    "area": "Maratahalli",
+    "city_airport": {
+      "shared": 530,
+      "sedan": 870,
+      "suv": 1480
+    },
+    "airport_city": {
+      "shared": 630,
+      "sedan": 970,
+      "suv": 1580
+    }
+  },
+  {
+    "area": "Mahadevapura",
+    "city_airport": {
+      "shared": 490,
+      "sedan": 810,
+      "suv": 1390
+    },
+    "airport_city": {
+      "shared": 590,
+      "sedan": 910,
+      "suv": 1490
+    }
+  },
+  {
+    "area": "Fraser Town",
+    "city_airport": {
+      "shared": 430,
+      "sedan": 720,
+      "suv": 1230
+    },
+    "airport_city": {
+      "shared": 530,
+      "sedan": 820,
+      "suv": 1330
+    }
+  },
+  {
+    "area": "Cox Town",
+    "city_airport": {
+      "shared": 460,
+      "sedan": 760,
+      "suv": 1310
+    },
+    "airport_city": {
+      "shared": 560,
+      "sedan": 860,
+      "suv": 1410
+    }
+  },
+  {
+    "area": "Halasuru",
+    "city_airport": {
+      "shared": 450,
+      "sedan": 740,
+      "suv": 1280
+    },
+    "airport_city": {
+      "shared": 550,
+      "sedan": 840,
+      "suv": 1380
+    }
+  },
+  {
+    "area": "HAL",
+    "city_airport": {
+      "shared": 580,
+      "sedan": 940,
+      "suv": 1610
+    },
+    "airport_city": {
+      "shared": 680,
+      "sedan": 1040,
+      "suv": 1710
+    }
+  },
+  {
+    "area": "Domlur",
+    "city_airport": {
+      "shared": 480,
+      "sedan": 790,
+      "suv": 1360
+    },
+    "airport_city": {
+      "shared": 580,
+      "sedan": 890,
+      "suv": 1460
+    }
+  },
+  {
+    "area": "CV Raman Nagar",
+    "city_airport": {
+      "shared": 480,
+      "sedan": 790,
+      "suv": 1360
+    },
+    "airport_city": {
+      "shared": 580,
+      "sedan": 890,
+      "suv": 1460
+    }
+  },
+  {
+    "area": "Garudachar Palya",
+    "city_airport": {
+      "shared": 500,
+      "sedan": 830,
+      "suv": 1430
+    },
+    "airport_city": {
+      "shared": 600,
+      "sedan": 930,
+      "suv": 1530
+    }
+  },
+  {
+    "area": "Hoodi",
+    "city_airport": {
+      "shared": 520,
+      "sedan": 850,
+      "suv": 1460
+    },
+    "airport_city": {
+      "shared": 620,
+      "sedan": 950,
+      "suv": 1560
+    }
+  },
+  {
+    "area": "Whitefield",
+    "city_airport": {
+      "shared": 460,
+      "sedan": 770,
+      "suv": 1320
+    },
+    "airport_city": {
+      "shared": 560,
+      "sedan": 870,
+      "suv": 1420
+    }
+  },
+  {
+    "area": "Vartur",
+    "city_airport": {
+      "shared": 500,
+      "sedan": 820,
+      "suv": 1410
+    },
+    "airport_city": {
+      "shared": 600,
+      "sedan": 920,
+      "suv": 1510
+    }
+  },
+  {
+    "area": "Mullur",
+    "city_airport": {
+      "shared": 620,
+      "sedan": 1010,
+      "suv": 1720
+    },
+    "airport_city": {
+      "shared": 720,
+      "sedan": 1110,
+      "suv": 1820
+    }
+  },
+  {
+    "area": "Balagere",
+    "city_airport": {
+      "shared": 580,
+      "sedan": 950,
+      "suv": 1630
+    },
+    "airport_city": {
+      "shared": 680,
+      "sedan": 1050,
+      "suv": 1730
+    }
+  },
+  {
+    "area": "Pattandur Agrahara",
+    "city_airport": {
+      "shared": 470,
+      "sedan": 780,
+      "suv": 1340
+    },
+    "airport_city": {
+      "shared": 570,
+      "sedan": 880,
+      "suv": 1440
+    }
+  },
+  {
+    "area": "Tin Factory",
+    "city_airport": {
+      "shared": 480,
+      "sedan": 790,
+      "suv": 1360
+    },
+    "airport_city": {
+      "shared": 580,
+      "sedan": 890,
+      "suv": 1460
+    }
+  }
+]
